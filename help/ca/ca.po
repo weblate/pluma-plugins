@@ -1,19 +1,21 @@
-# 
+#
 # Translators:
 # Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2021
-# 
+# naly zzwd <xeanhort007@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2021-06-26 22:39+0200\n"
-"PO-Revision-Date: 2020-12-08 11:27+0000\n"
-"Last-Translator: Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2021\n"
-"Language-Team: Catalan (https://app.transifex.com/mate/teams/13566/ca/)\n"
+"PO-Revision-Date: 2026-12-13 18:18+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan <https://translate.fedoraproject.org/projects/mate-"
+"desktop/help-documentation/pluma-plugins-help/ca/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ca\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -24,18 +26,20 @@ msgstr "Robert Antoni Buj Gelonch <rbuj@fedoraproject.org>, 2020"
 #: C/index.page:7
 msgctxt "link"
 msgid "Pluma Plugins"
-msgstr ""
+msgstr "Connectors de Pluma"
 
 #. (itstool) path: info/title
 #: C/index.page:8
 msgctxt "text"
 msgid "Pluma Plugins"
-msgstr ""
+msgstr "Connectors de Pluma"
 
 #. (itstool) path: info/desc
 #: C/index.page:10
 msgid "Use plugins to customize how pluma works for you."
 msgstr ""
+"Utilitzeu connectors per adaptar el funcionament de pluma a les vostres "
+"necessitats."
 
 #. (itstool) path: credit/name
 #: C/index.page:12 C/bookmarks.page:11 C/wordcompletion.page:11
@@ -46,12 +50,12 @@ msgstr "Jim Campbell"
 #. (itstool) path: credit/name
 #: C/index.page:16
 msgid "Robert Buj"
-msgstr ""
+msgstr "Robert Buj"
 
 #. (itstool) path: page/title
 #: C/index.page:22
 msgid "<_:media-1/> <_:media-2/> Pluma Plugins"
-msgstr ""
+msgstr "<_:media-1/> <_:media-2/> Connectors de Pluma"
 
 #. (itstool) path: page/p
 #: C/index.page:27
@@ -60,11 +64,14 @@ msgid ""
 "installed by default, but a large number of other plugins are available "
 "separately."
 msgstr ""
+"Podeu fer més coses amb <app>pluma</app> mitjançant connectors. N'hi ha "
+"diversos d'instal·lats per defecte, però també hi ha molts altres connectors "
+"disponibles per separat."
 
 #. (itstool) path: section/title
 #: C/index.page:32
 msgid "Additional Pluma Plugins"
-msgstr ""
+msgstr "Connectors addicionals de Pluma"
 
 #. (itstool) path: p/link
 #: C/legal-plugins.xml:7
@@ -79,6 +86,10 @@ msgid ""
 "a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, "
 "California, 94041, USA."
 msgstr ""
+"Aquesta obra té llicència sota la Llicència Creative Commons Reconeixement-"
+"CompartirIgual 3.0 No adaptada. Per veure'n una còpia, visiteu <_:link-1/> o "
+"envieu una carta a Creative Commons, 444 Castro Street, Suite 900, Mountain "
+"View, California, 94041, USA."
 
 #. (itstool) path: info/desc
 #: C/bookmarks.page:15
@@ -97,6 +108,10 @@ msgid ""
 "within your document or program, making them easier to find. You can also "
 "move up or down between bookmarks, making document navigation a bit faster."
 msgstr ""
+"Els marcadors de <app>pluma</app> us permeten destacar línies de text "
+"importants del document o del programa perquè sigui més fàcil trobar-les. "
+"També podeu desplaçar-vos amunt o avall entre els marcadors, cosa que fa una "
+"mica més ràpida la navegació pel document."
 
 #. (itstool) path: page/p
 #: C/bookmarks.page:25
@@ -105,6 +120,9 @@ msgid ""
 " <gui style=\"menuitem\">Preferences</gui><gui>Plugins</gui> "
 "<gui>Bookmarks</gui></guiseq>."
 msgstr ""
+"Per habilitar el connector de marcadors, seleccioneu <guiseq><gui "
+"style=\"menu\">Edita</gui> <gui style=\"menuitem\">Preferències</gui><gui>"
+"Connectors</gui> <gui>Marcadors</gui></guiseq>."
 
 #. (itstool) path: steps/title
 #: C/bookmarks.page:30
@@ -112,11 +130,13 @@ msgid ""
 "Bookmarks are inserted and removed by completing the same action. To insert "
 "or remove bookmarks:"
 msgstr ""
+"Els marcadors s'insereixen i s'eliminen amb la mateixa acció. Per inserir o "
+"eliminar marcadors:"
 
 #. (itstool) path: item/p
 #: C/bookmarks.page:33
 msgid "Navigate to the line where you want to insert or remove the bookmark."
-msgstr ""
+msgstr "Aneu a la línia on voleu inserir o eliminar el marcador."
 
 #. (itstool) path: item/p
 #: C/bookmarks.page:37
@@ -140,6 +160,8 @@ msgid ""
 "Press <keyseq><key>Ctrl</key><key>B</key></keyseq> to move to the next "
 "bookmark."
 msgstr ""
+"Premeu <keyseq><key>Ctrl</key><key>B</key></keyseq> per anar al marcador "
+"següent."
 
 #. (itstool) path: item/p
 #: C/bookmarks.page:50
@@ -147,6 +169,8 @@ msgid ""
 "Press <keyseq><key>Ctrl</key><key>Shift</key><key>B</key></keyseq> to move "
 "to the previous bookmark."
 msgstr ""
+"Premeu <keyseq><key>Ctrl</key><key>Shift</key><key>B</key></keyseq> per anar "
+"al marcador anterior."
 
 #. (itstool) path: note/p
 #: C/bookmarks.page:53
@@ -156,11 +180,15 @@ msgid ""
 "Bookmark</gui></guiseq> or <guiseq><gui style=\"menu\">Edit</gui> <gui "
 "style=\"menuitem\">Go to Previous Bookmark</gui></guiseq>."
 msgstr ""
+"Si preferiu utilitzar el ratolí, podeu fer clic a <guiseq><gui "
+"style=\"menu\">Edita</gui><gui style=\"menuitem\">Vés al següent marcador</"
+"gui></guiseq> o <guiseq><gui style=\"menu\">Edita</gui> <gui "
+"style=\"menuitem\">Vés a l'anterior marcador</gui></guiseq>."
 
 #. (itstool) path: credit/name
 #: C/wordcompletion.page:15
 msgid "Paul Weaver"
-msgstr ""
+msgstr "Paul Weaver"
 
 #. (itstool) path: credit/name
 #: C/wordcompletion.page:19 C/terminal.page:16
@@ -170,7 +198,7 @@ msgstr "Sindhu S"
 #. (itstool) path: info/desc
 #: C/wordcompletion.page:25
 msgid "Autocomplete words or portions of code as you type."
-msgstr ""
+msgstr "Completeu automàticament paraules o fragments de codi mentre escriviu."
 
 #. (itstool) path: page/title
 #: C/wordcompletion.page:28
@@ -183,11 +211,13 @@ msgid ""
 "The <app>Word Completion</app> plugin can speed up your editing by "
 "suggesting completions of words as you type."
 msgstr ""
+"El connector de <app>compleció de paraules</app> pot accelerar l'edició "
+"suggerint com completar les paraules mentre escriviu."
 
 #. (itstool) path: steps/title
 #: C/wordcompletion.page:34 C/bracketcompletion.page:24
 msgid "To enable the plugin:"
-msgstr ""
+msgstr "Per habilitar el connector:"
 
 #. (itstool) path: item/p
 #: C/wordcompletion.page:36
@@ -196,11 +226,16 @@ msgid ""
 "<guiseq><gui style=\"menuitem\">Preferences</gui> <gui "
 "style=\"tab\">Plugins</gui></guiseq>."
 msgstr ""
+"Premeu el botó del menú de la cantonada superior dreta de la finestra i "
+"seleccioneu <guiseq><gui style=\"menuitem\">Preferències</gui> <gui "
+"style=\"tab\">Connectors</gui></guiseq>."
 
 #. (itstool) path: item/p
 #: C/wordcompletion.page:41
 msgid "Select <gui style=\"menuitem\">Word Completion</gui> to enable the plugin."
 msgstr ""
+"Seleccioneu <gui style=\"menuitem\">Compleció de paraules</gui> per "
+"habilitar el connector."
 
 #. (itstool) path: page/p
 #: C/wordcompletion.page:46
@@ -211,6 +246,11 @@ msgid ""
 "document and upon pre-defined keywords if your document is of a recognised "
 "format."
 msgstr ""
+"Mentre editeu, el connector de <app>compleció de paraules</app> mostrarà "
+"automàticament una llista emergent de paraules que comencen per les lletres "
+"que ja heu escrit. Els suggeriments es basen en les paraules que apareixen "
+"en altres llocs del document i en paraules clau predefinides si el document "
+"té un format reconegut."
 
 #. (itstool) path: page/p
 #: C/wordcompletion.page:52
@@ -219,11 +259,15 @@ msgid ""
 "<keyseq><key>Alt</key><key>Num</key></keyseq>, where <key>Num</key> is the "
 "number displayed next to your desired word."
 msgstr ""
+"Per inserir una paraula suggerida, feu-hi doble clic a la llista emergent o "
+"premeu <keyseq><key>Alt</key><key>Núm</key></keyseq>, on <key>Núm</key> és "
+"el número que es mostra al costat de la paraula que voleu."
 
 #. (itstool) path: info/desc
 #: C/bracketcompletion.page:15
 msgid "Auto-complete closing brackets."
 msgstr ""
+"Completeu automàticament els parèntesis, claus i claudàtors de tancament."
 
 #. (itstool) path: page/title
 #: C/bracketcompletion.page:18
@@ -236,6 +280,9 @@ msgid ""
 "The <app>Bracket Completion</app> plugin will auto-complete closing brackets"
 " for curly braces, parentheses and square brackets."
 msgstr ""
+"El connector d'<app>emparellament de parèntesis</app> completarà "
+"automàticament el caràcter de tancament de les claus, els parèntesis i els "
+"claudàtors."
 
 #. (itstool) path: item/p
 #: C/bracketcompletion.page:26
@@ -244,6 +291,8 @@ msgid ""
 "style=\"menuitem\">Preferences</gui> <gui "
 "style=\"tab\">Plugins</gui></guiseq>."
 msgstr ""
+"Aneu a <guiseq><gui style=\"menuitem\">Edita</gui> <gui style=\"menuitem\">"
+"Preferències</gui> <gui style=\"tab\">Connectors</gui></guiseq>."
 
 #. (itstool) path: item/p
 #: C/bracketcompletion.page:32
@@ -251,16 +300,20 @@ msgid ""
 "Select <gui style=\"menuitem\">Bracket Completion</gui> to enable the "
 "plugin."
 msgstr ""
+"Seleccioneu <gui style=\"menuitem\">Emparellament de parèntesis</gui> per "
+"habilitar el connector."
 
 #. (itstool) path: note/p
 #: C/bracketcompletion.page:38
 msgid "This plugin does not automatically insert closing HTML or XML tags."
 msgstr ""
+"Aquest connector no insereix automàticament les etiquetes de tancament "
+"d'HTML o XML."
 
 #. (itstool) path: info/desc
 #: C/codecomment.page:15
 msgid "Comment-out or uncomment a block of code."
-msgstr ""
+msgstr "Comenteu o descomenteu un bloc de codi."
 
 #. (itstool) path: page/title
 #: C/codecomment.page:18
@@ -274,6 +327,10 @@ msgid ""
 "understand a program's code, but they don't affect how a program works. "
 "Comments are separated from other parts of a program by special characters."
 msgstr ""
+"Els comentaris del codi són fragments de text que ajuden les persones a "
+"entendre el codi d'un programa, però que no afecten el funcionament del "
+"programa. Els comentaris se separen de la resta del programa amb caràcters "
+"especials."
 
 #. (itstool) path: page/p
 #: C/codecomment.page:25
@@ -283,6 +340,11 @@ msgid ""
 " style=\"menu\">Edit</gui><gui style=\"menuitem\">Preferences</gui> "
 "<gui>Plugins</gui><gui>Code Comment</gui></guiseq>."
 msgstr ""
+"El connector de <app>comentaris al codi</app> facilita crear o eliminar "
+"ràpidament comentaris al codi. Per habilitar el connector de comentaris al "
+"codi, seleccioneu <guiseq><gui style=\"menu\">Edita</gui><gui "
+"style=\"menuitem\">Preferències</gui> <gui>Connectors</gui><gui>Comentaris "
+"al codi</gui></guiseq>."
 
 #. (itstool) path: steps/title
 #: C/codecomment.page:31
@@ -301,6 +363,9 @@ msgid ""
 "To add a comment, click <guiseq><gui style=\"menu\">Edit</gui> <gui>Comment "
 "Code</gui></guiseq>, or press <keyseq><key>Ctrl</key> <key>M</key></keyseq>."
 msgstr ""
+"Per afegir un comentari, feu clic a <guiseq><gui style=\"menu\">Edita</gui> "
+"<gui>Comenta el codi</gui></guiseq>, o premeu <keyseq><key>Ctrl</key> <key>"
+"M</key></keyseq>."
 
 #. (itstool) path: item/p
 #: C/codecomment.page:42
@@ -309,6 +374,9 @@ msgid ""
 "<gui>Uncomment Code</gui></guiseq>, or press <keyseq><key>Shift</key> "
 "<key>Ctrl</key><key>M</key></keyseq>."
 msgstr ""
+"Per eliminar un comentari, feu clic a <guiseq><gui style=\"menu\">Edita</"
+"gui> <gui>Descomenta el codi</gui></guiseq>, o premeu <keyseq><key>Shift</"
+"key> <key>Ctrl</key><key>M</key></keyseq>."
 
 #. (itstool) path: note/p
 #: C/codecomment.page:49
@@ -318,12 +386,18 @@ msgid ""
 "your language or syntax, you can select it from the language list in the "
 "bottom <gui>Status bar</gui>."
 msgstr ""
+"<app>pluma</app> utilitzarà automàticament l'estil de comentari correcte "
+"segons el llenguatge o la sintaxi del fitxer. Si <app>pluma</app> no "
+"identifica el llenguatge o la sintaxi, el podeu seleccionar a la llista de "
+"llenguatges de la <gui>Barra d'estat</gui> inferior."
 
 #. (itstool) path: info/desc
 #: C/synctex.page:17
 msgid ""
 "Quickly switch between TeX source files and rendered PDF documents in atril."
 msgstr ""
+"Canvieu ràpidament entre els fitxers font de TeX i els documents PDF "
+"generats a atril."
 
 #. (itstool) path: page/title
 #: C/synctex.page:21
@@ -338,11 +412,16 @@ msgid ""
 "use SyncTeX in <app>pluma</app> to quickly switch from an opened TeX source "
 "file to a PDF document opened in <app>atril</app> and vice versa."
 msgstr ""
+"SyncTeX és un mètode que permet la sincronització entre un fitxer font de "
+"TeX i la sortida PDF generada per un compilador de TeX/LaTeX. Aquest "
+"connector permet utilitzar SyncTeX a <app>pluma</app> per canviar ràpidament "
+"d'un fitxer font de TeX obert a un document PDF obert a <app>atril</app> i "
+"viceversa."
 
 #. (itstool) path: steps/title
 #: C/synctex.page:29
 msgid "To enable the <app>SyncTeX</app> plugin:"
-msgstr ""
+msgstr "Per habilitar el connector <app>SyncTeX</app>:"
 
 #. (itstool) path: item/p
 #: C/synctex.page:31 C/terminal.page:35
@@ -351,11 +430,14 @@ msgid ""
 "style=\"menuitem\">Preferences</gui> <gui "
 "style=\"tab\">Plugins</gui></guiseq>."
 msgstr ""
+"Seleccioneu <guiseq><gui style=\"menu\">Edita</gui> <gui style=\"menuitem\">"
+"Preferències</gui> <gui style=\"tab\">Connectors</gui></guiseq>."
 
 #. (itstool) path: item/p
 #: C/synctex.page:36
 msgid "Select <gui style=\"menuitem\">SyncTeX</gui> to enable the plugin."
 msgstr ""
+"Seleccioneu <gui style=\"menuitem\">SyncTeX</gui> per habilitar el connector."
 
 #. (itstool) path: note/p
 #: C/synctex.page:42
@@ -364,6 +446,9 @@ msgid ""
 "installed. Both are provided by TeX distributions such as TeX Live. Also "
 "<app>atril</app> must be installed."
 msgstr ""
+"Perquè aquest connector sigui útil, cal tenir instal·lats un compilador de "
+"TeX/LaTeX i SyncTeX. Tots dos els proporcionen distribucions de TeX com ara "
+"TeX Live. També cal tenir instal·lat <app>atril</app>."
 
 #. (itstool) path: item/p
 #: C/synctex.page:49
@@ -372,6 +457,9 @@ msgid ""
 "can be found in the <link "
 "xref=\"help:atril#synctex\"><app>atril</app>-SyncTeX documentation</link>."
 msgstr ""
+"Trobareu informació bàsica sobre com configurar SyncTeX i compilar documents "
+"LaTeX a la <link xref=\"help:atril#synctex\">documentació de SyncTeX d'<app>"
+"atril</app></link>."
 
 #. (itstool) path: item/p
 #: C/synctex.page:55
@@ -380,6 +468,9 @@ msgid ""
 "xref=\"help:atril/synctex-search\"> <app>atril</app>-SyncTeX "
 "documentation</link>."
 msgstr ""
+"Les dreceres de teclat i els controls del ratolí també es documenten a la "
+"<link xref=\"help:atril/synctex-search\">documentació de SyncTeX d'<app>"
+"atril</app></link>."
 
 #. (itstool) path: item/p
 #: C/synctex.page:60
@@ -387,6 +478,8 @@ msgid ""
 "<app>Gnome-LaTeX</app> and <app>Gummi</app> are alternative text editors "
 "specifically designed for writing TeX code."
 msgstr ""
+"<app>Gnome-LaTeX</app> i <app>Gummi</app> són editors de text alternatius "
+"dissenyats específicament per escriure codi TeX."
 
 #. (itstool) path: info/desc
 #: C/terminal.page:22
@@ -406,6 +499,11 @@ msgid ""
 "pane of the <app>pluma</app> window. This will let you run scripts, install "
 "needed software, or test your program without leaving <app>pluma</app>."
 msgstr ""
+"<app>pluma</app> permet incloure una versió incrustada del <app>Terminal de "
+"MATE</app>, l'aplicació de línia d'ordres de MATE, al plafó inferior de la "
+"finestra de <app>pluma</app>. Això us permetrà executar scripts, instal·lar "
+"el programari necessari o provar el programa sense sortir de <app>pluma</app>"
+"."
 
 #. (itstool) path: steps/title
 #: C/terminal.page:33
@@ -434,3 +532,6 @@ msgid ""
 " Pane</gui></guiseq>. Alternatively, you can press "
 "<keyseq><key>Ctrl</key><key>F9</key></keyseq>."
 msgstr ""
+"Seleccioneu <guiseq><gui style=\"menu\">Vista</gui> <gui style=\"menuitem\">"
+"Plafó inferior</gui></guiseq>. També podeu prémer <keyseq><key>Ctrl</key>"
+"<key>F9</key></keyseq>."
